@@ -1,0 +1,20 @@
+pkgbase = barc
+	pkgdesc = Graphical GTK4 archive manager and solid-block inspector for .bn archives
+	pkgver = 0.2.4.13
+	pkgrel = 1
+	url = https://github.com/do-it-interactive/barc-releases
+	install = barc.install
+	arch = x86_64
+	license = LicenseRef-proprietary
+	depends = gtk4
+	depends = libadwaita
+	depends = glib2
+	depends = hicolor-icon-theme
+	depends = shared-mime-info
+	depends = desktop-file-utils
+	options = !debug
+	options = !strip
+	source = https://github.com/do-it-interactive/barc-releases/releases/download/v0.2.4.13/barc-0.2.4.13-1-x86_64-release.tar.zst
+	sha256sums = 2d1ee007e370bfe48682c79f917cf95f976fcf786efd00f26fa94209e914bcc7
+
+pkgname = barc
