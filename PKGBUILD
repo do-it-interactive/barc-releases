@@ -1,18 +1,18 @@
 # Maintainer: Abdurauf Salimov <DecuBan@users.noreply.github.com>
 pkgname=barc-bin
-pkgver=0.2.4.29
+pkgver=0.2.4.33
 pkgrel=1
 pkgdesc="Native GTK4 and libadwaita archive manager and solid-stream inspector for binarc (.bn)"
 arch=('x86_64')
 url="https://github.com/do-it-interactive/barc-releases"
 license=('LicenseRef-Proprietary')
-depends=('fribidi' 'gtk4' 'libadwaita' 'hicolor-icon-theme' 'shared-mime-info')
+depends=('gtk4' 'libadwaita' 'hicolor-icon-theme' 'shared-mime-info')
 install=barc.install
 provides=('barc')
 conflicts=('barc' 'barc-git')
 options=('!strip' '!debug')
-source=("https://github.com/do-it-interactive/barc-releases/releases/download/v0.2.4.29/barc-bin-0.2.4.29-1-x86_64-arch.tar.zst")
-sha256sums=('9ad4530ae34c04d3c10a45d74cffeacc05c59f4d5d1d463c086b40d9a3fbf014')
+source=("https://github.com/do-it-interactive/barc-releases/releases/download/v0.2.4.33/barc-bin-0.2.4.33-1-x86_64-arch.tar.zst")
+sha256sums=('2a13d0bb338f2527e8efdd5780f8d68c8af7539668acef261304cc538e832f92')
 
 package() {
   local dist_dir="$srcdir/barc-${pkgver}-linux-x86_64"
@@ -23,4 +23,8 @@ package() {
   install -Dm644 "$dist_dir/share/icons/hicolor/symbolic/apps/org.binarc.barc-symbolic.svg" "$pkgdir/usr/share/icons/hicolor/symbolic/apps/org.binarc.barc-symbolic.svg"
   install -Dm644 "$dist_dir/share/mime/packages/org.binarc.barc.xml" "$pkgdir/usr/share/mime/packages/org.binarc.barc.xml"
   install -Dm644 "$dist_dir/share/metainfo/org.binarc.barc.metainfo.xml" "$pkgdir/usr/share/metainfo/org.binarc.barc.metainfo.xml"
+  if [ -d "$dist_dir/share/locale" ]; then
+    install -dm755 "$pkgdir/usr/share"
+    cp -a "$dist_dir/share/locale" "$pkgdir/usr/share/"
+  fi
 }
