@@ -1,6 +1,6 @@
 pkgbase = barc-bin
 	pkgdesc = Native GTK4 and libadwaita archive manager and solid-stream inspector for binarc (.bn)
-	pkgver = 0.5.17.66
+	pkgver = 0.5.17.1
 	pkgrel = 1
 	url = https://github.com/do-it-interactive/barc-releases
 	install = barc.install
@@ -16,7 +16,7 @@ pkgbase = barc-bin
 	conflicts = barc-git
 	options = !strip
 	options = !debug
-	source = https://github.com/do-it-interactive/barc-releases/releases/download/v0.5.17.66/barc-bin-0.5.17.66-1-x86_64-arch.tar.zst
-	sha256sums = fc032bf827ba812822aa95b906864f883ecafe7658666aefb1ea36a46229f9e1
+	source = https://github.com/do-it-interactive/barc-releases/releases/download/v0.5.17.1/barc-bin-0.5.17.1-1-x86_64-arch.tar.zst
+	sha256sums = 92d2996e04c03f596d12d98d671896d4393db90499d6428ac6175460be38b77d
 
 pkgname = barc-bin
