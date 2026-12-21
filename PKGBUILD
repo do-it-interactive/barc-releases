@@ -12,7 +12,7 @@ provides=('barc')
 conflicts=('barc' 'barc-git')
 options=('!strip' '!debug')
 source=("https://github.com/do-it-interactive/barc-releases/releases/download/v0.6.26.102/barc-bin-0.6.26.102-1-x86_64-arch.tar.zst")
-sha256sums=('b68aec7c4e9bd2868cd675cc251dfd87c733af75ebe99285e6c4873e723e0449')
+sha256sums=('a327bfe49d47518ab1dc2697ad48b01f45d7bbee3ac526c169fc91fc48ac8fcb')
 
 package() {
   local dist_dir="$srcdir/barc-${pkgver}-linux-x86_64"
